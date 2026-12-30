@@ -1,0 +1,48 @@
+MoSt-GS Non-Commercial Research License
+Version 1.0
+
+1. Scope
+
+This license covers the original MoSt-GS source code, scripts, configuration
+files and tests in this repository (the "Software"). Each copyright holder
+grants rights only to the portions of the Software they are entitled to
+license.
+
+The paper, figures, datasets, model weights and third-party components are
+excluded. Their respective rights holders and license terms govern their use.
+
+2. Permission for non-commercial research
+
+Subject to the conditions below, each copyright holder grants you a worldwide,
+non-exclusive, royalty-free license to use, reproduce, modify and distribute
+the Software, in source or compiled form, solely for non-commercial research.
+This includes reproducing experiments, evaluating methods and publishing
+research findings.
+
+Non-commercial research means scientific investigation that is not primarily
+intended to secure a commercial advantage or monetary compensation. Developing
+or testing a commercial product or service, providing paid services with the
+Software, or selling or licensing the Software for a fee is commercial use.
+
+3. Redistribution
+
+If you distribute the Software or a modified version, you must include a
+complete copy of this license, preserve existing copyright and attribution
+notices, and clearly identify your modifications. You must distribute the
+Software and modifications to it under this same license.
+
+4. Other uses
+
+Any use outside the permission granted above, including commercial use,
+requires separate prior written permission from the relevant rights holders.
+All rights not expressly granted are reserved. Nothing in this license limits
+rights you have under applicable law independently of this license.
+
+5. Disclaimer
+
+To the extent permitted by applicable law, the Software is provided "as is",
+without any express or implied warranty, including warranties of
+merchantability, fitness for a particular purpose and non-infringement.
+To the extent permitted by applicable law, the copyright holders and
+contributors are not liable for any claims, damages or other liability
+arising from the Software or its use.

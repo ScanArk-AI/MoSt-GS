@@ -1,0 +1,129 @@
+scene:
+  fps: 30.0
+  length_scale: 2.0
+  time_scale: 1.2
+  coordinate_origin:
+  - 0.0
+  - 0.0
+  - 2.0
+  train_frames:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
+  - 16
+  - 17
+  - 18
+  - 19
+  - 20
+  - 21
+  - 22
+  - 23
+  - 24
+  depth_frames:
+  - 0
+material:
+  model: corotation
+  rho: 450
+  mu: 160000.0
+  lambda: 160000.0
+physics:
+  dt: 0.0005555555555555556
+  j_min: 0.05
+  gravity:
+  - 0.0
+  - 0.0
+  - -9.81
+  floor_z: 0.8
+  friction: 0.5
+genesis:
+  backend: cuda
+  grid_density: 8.0
+  lower_bound:
+  - -2.5
+  - -2.0
+  - 0.0
+  upper_bound:
+  - 2.5
+  - 2.0
+  - 4.5
+rendering:
+  backend: cuda
+training:
+  seed: 0
+  threads: 4
+  steps: 1000
+  lr: 0.01
+  initial_velocity:
+  - 0.0
+  - 0.0
+  - 0.0
+  log_every: 10
+  velocity_mode: uniform
+  velocity_lr: 0.01
+  field_lr: 0.001
+  save_every: 250
+  batch_frames: 5
+  normalize_screen_gradients: true
+  save_initial: true
+  checkpoint_render_loss: true
+loss:
+  rgb: 5.0
+  ssim: 0.5
+  depth: 0.0
+  mask: 0.2
+  depth_visible: 0.1
+pidg:
+  bound: 1.6
+hexplane:
+  channels: 4
+  spatial_resolution: 32
+  time_resolution: 32
+  hidden_dim: 64
+  init_std: 0.001
+  log_scale_limit: 0.12
+  rotation_limit: 0.25
+  opacity_limit: 1.0
+  color_limit: 0.15
+gaussian_refinement:
+  freeze_topology_step: 1000
+  densify_interval: 25
+  gradient_threshold: 0.0002
+  min_opacity: 0.005
+  max_screen_size: 128.0
+  percent_dense: 0.01
+  position_lr: 3.2e-05
+  feature_lr: 0.005
+  opacity_lr: 0.01
+  scaling_lr: 0.001
+  rotation_lr: 0.001
+  max_gaussians: 80000
+particle_refinement:
+  position_lr: 0.001
+  anchor: 0.001
+  smoothness: 0.001
+  spacing: 0.12
+  voxel_size: 0.04
+  threshold: 0.2
+  iterations: 200
+  resampling:
+    mode: event
+    en_every: 20
+    domain_every: 80
+    tau_n: 0.2
+    tau_v: 0.1
+    confirm_checks: 2
+    warmup: 50
+    min_interval: 80

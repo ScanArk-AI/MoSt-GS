@@ -1,0 +1,158 @@
+scene:
+  fps: 30.0
+  length_scale: 2.0
+  time_scale: 1.2
+  coordinate_origin:
+  - 0.0
+  - 0.0
+  - 2.0
+  train_frames:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5
+  - 6
+  - 7
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
+  - 16
+  - 17
+  - 18
+  - 19
+  - 20
+  - 21
+  - 22
+  - 23
+  - 24
+  depth_frames:
+  - 0
+material:
+  model: corotation
+  rho: 1050.0
+  mu: 1071428.5714285716
+  lambda: 4285714.285714287
+physics:
+  dt: 0.0001388888888888889
+  j_min: 0.05
+  gravity:
+  - 0.0
+  - 0.0
+  - -9.81
+  floor_z: 0.8
+  friction: 0.5
+genesis:
+  backend: cuda
+  grid_density: 32.0
+  lower_bound:
+  - -2.09375
+  - -0.84375
+  - 0.53125
+  upper_bound:
+  - 0.0625
+  - 1.125
+  - 3.46875
+  check_grid_boundary: true
+rendering:
+  backend: cuda
+training:
+  seed: 0
+  threads: 4
+  steps: 1000
+  lr: 0.01
+  initial_velocity:
+  - 0.0
+  - 0.0
+  - 0.0
+  log_every: 10
+  velocity_mode: uniform
+  velocity_lr: 0.01
+  field_lr: 0.001
+  save_every: 250
+  batch_frames: 5
+  normalize_screen_gradients: true
+  save_initial: true
+  checkpoint_render_loss: true
+  full_checkpoint_every: 160
+loss:
+  rgb: 5.0
+  ssim: 0.5
+  depth: 0.0
+  mask: 0.2
+  depth_visible: 0.1
+pidg:
+  bound: 1.6
+hexplane:
+  channels: 4
+  spatial_resolution: 32
+  time_resolution: 32
+  hidden_dim: 64
+  init_std: 0.001
+  log_scale_limit: 0.12
+  rotation_limit: 0.25
+  opacity_limit: 1.0
+  color_limit: 0.15
+  log_scale_negative_limit: 0.6931471805599453
+  opacity_negative_limit: 4.0
+gaussian_refinement:
+  freeze_topology_step: 1000
+  densify_interval: 25
+  gradient_threshold: 0.0002
+  min_opacity: 0.005
+  max_screen_size: 128.0
+  percent_dense: 0.01
+  position_lr: 3.2e-05
+  feature_lr: 0.005
+  opacity_lr: 0.01
+  scaling_lr: 0.001
+  rotation_lr: 0.001
+  max_gaussians: 80000
+  material_support_radius_factor: 2.0
+particle_refinement:
+  position_lr: 0.001
+  anchor: 0.001
+  smoothness: 0.001
+  spacing: 0.03
+  voxel_size: 0.01
+  threshold: 0.2
+  iterations: 200
+  volume_options:
+    minimum_std: 0.005
+    closing_radius: 0.02
+    largest_component: true
+  resampling:
+    mode: event
+    en_every: 20
+    domain_every: 80
+    tau_n: 0.2
+    tau_v: 0.1
+    confirm_checks: 2
+    warmup: 50
+    min_interval: 80
+reference_surface:
+  refresh_every: 25
+  warmup_updates: 50
+  neighbors: 17
+  minimum_neighbors: 8
+  anchor_opacity: 0.2
+  target_opacity: 0.05
+  surface_band_voxels: 2.0
+  planarity_ratio: 0.15
+  line_ratio: 0.1
+  attachment_radius_spacing: 1.0
+  normal_cosine: 0.8
+  normal_std_ratio: 0.2
+  maximum_std_ratio: 2.0
+  support_sigma: 3.0
+  weights:
+    plane: 0.002
+    thickness: 0.001
+    extent: 0.00025
+    gap: 0.00025

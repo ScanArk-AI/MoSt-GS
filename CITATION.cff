@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "Please cite the MoSt-GS preprint if you use this software in your research."
+title: MoSt-GS
+type: software
+repository-code: "https://github.com/ScanArk-AI/MoSt-GS"
+authors: &authors
+  - family-names: He
+    given-names: Chao
+  - family-names: Yu
+    given-names: Bruce X.B.
+  - family-names: Guo
+    given-names: YuHao
+  - family-names: Peng
+    given-names: Yun
+  - family-names: Liu
+    given-names: ChuangWei
+  - family-names: Lu
+    given-names: Bo
+preferred-citation:
+  type: generic
+  title: "MoSt-GS: Physics-Based Monocular Reconstruction of Motion and Internal Stress with Gaussian Splatting"
+  authors: *authors
+  year: 2026
+  notes: "Preprint, December 30, 2026"
