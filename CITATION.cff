@@ -2,6 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the MoSt-GS preprint if you use this software in your research."
 title: MoSt-GS
 type: software
+url: "https://scanark-ai.github.io/MoSt-GS-page/"
 repository-code: "https://github.com/ScanArk-AI/MoSt-GS"
 authors: &authors
   - family-names: He
@@ -21,4 +22,6 @@ preferred-citation:
   title: "MoSt-GS: Physics-Based Monocular Reconstruction of Motion and Internal Stress with Gaussian Splatting"
   authors: *authors
   year: 2026
-  notes: "Preprint, December 30, 2026"
+  doi: "10.48550/arXiv.2612.47768"
+  url: "https://arxiv.org/abs/2612.47768"
+  notes: "arXiv:2612.47768 [cs.CV]"

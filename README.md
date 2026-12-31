@@ -10,7 +10,8 @@
 </p>
 
 <p align="center">
-  <strong>Paper (Coming Soon)</strong> &nbsp;·&nbsp;
+  <a href="https://arxiv.org/abs/2612.47768">Paper</a> &nbsp;·&nbsp;
+  <a href="https://scanark-ai.github.io/MoSt-GS-page/">Project Page</a> &nbsp;·&nbsp;
   <a href="assets/pipeline.png">Pipeline</a> &nbsp;·&nbsp;
   <a href="docs/installation.md">Installation</a> &nbsp;·&nbsp;
   <a href="docs/reconstruction.md">Reconstruction</a> &nbsp;·&nbsp;
@@ -64,10 +65,14 @@ Stress metrics compare the volume-mean von Mises curves over frames 1–24. Alig
 
 ```bibtex
 @misc{he2026mostgs,
-  title  = {{MoSt-GS}: Physics-Based Monocular Reconstruction of Motion and Internal Stress with Gaussian Splatting},
+  title = {{MoSt-GS}: Physics-Based Monocular Reconstruction of Motion and Internal Stress with Gaussian Splatting},
   author = {He, Chao and Yu, Bruce X.B. and Guo, YuHao and Peng, Yun and Liu, ChuangWei and Lu, Bo},
-  year   = {2026},
-  note   = {Preprint, December 30}
+  year = {2026},
+  eprint = {2612.47768},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CV},
+  doi = {10.48550/arXiv.2612.47768},
+  url = {https://arxiv.org/abs/2612.47768}
 }
 ```
 
